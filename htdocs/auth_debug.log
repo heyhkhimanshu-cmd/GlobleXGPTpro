@@ -1,0 +1,422 @@
+2025-12-31 11:55:52,068 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 12:39:37,566 - __main__ - INFO - Attempting login for: hkhimanshu9009@gmail.com
+2025-12-31 12:39:38,794 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 12:39:50,059 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 12:45:29,626 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 12:53:59,258 - __main__ - INFO - Attempting login for: hkhimanshu9009@gmail.com
+2025-12-31 12:54:00,387 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 12:54:04,049 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 12:54:10,113 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 12:55:52,829 - __main__ - INFO - Attempting login for: hkhimanshu9009@gmail.com
+2025-12-31 12:55:54,052 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 12:56:00,224 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 12:59:23,916 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 12:59:26,511 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:04:12,497 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 13:04:13,050 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 13:04:15,729 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:04:16,599 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:04:16,874 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:04:17,054 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:04:25,186 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:06:27,828 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 13:06:28,542 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 13:06:31,137 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:06:37,710 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:08:50,162 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:08:57,908 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:10:07,248 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 13:10:07,722 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 13:10:10,173 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:12:23,860 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:12:25,507 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:12:26,297 - __main__ - ERROR - SIGNUP ERROR: Database error saving new user
+2025-12-31 13:17:44,630 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 13:17:46,046 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 13:17:58,930 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 13:17:59,102 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:18:00,118 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 13:18:00,266 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:18:00,332 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 13:18:00,484 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:18:06,837 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 13:18:07,010 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:18:46,874 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 13:18:47,149 - __main__ - INFO - Login successful
+2025-12-31 13:40:08,180 - __main__ - INFO - Attempting login for: himanshukumar276129@gmail.com
+2025-12-31 13:40:08,348 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:41:56,036 - __main__ - INFO - Attempting login for: hkhimanshu9009@gmail.com
+2025-12-31 13:41:56,547 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:41:57,569 - __main__ - INFO - Attempting login for: hkhimanshu9009@gmail.com
+2025-12-31 13:41:57,720 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:41:57,770 - __main__ - INFO - Attempting login for: hkhimanshu9009@gmail.com
+2025-12-31 13:41:57,924 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:41:57,982 - __main__ - INFO - Attempting login for: hkhimanshu9009@gmail.com
+2025-12-31 13:41:58,122 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:43:12,323 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 13:43:12,568 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:43:30,665 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 13:43:30,905 - __main__ - INFO - Login successful
+2025-12-31 13:57:15,001 - __main__ - INFO - Attempting login for: himanshukumar276129@gmail.com
+2025-12-31 13:57:15,163 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:57:46,505 - __main__ - INFO - Attempting login for: himanshukumar276129@gmail.com
+2025-12-31 13:57:46,699 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:57:47,528 - __main__ - INFO - Attempting login for: himanshukumar276129@gmail.com
+2025-12-31 13:57:47,699 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2025-12-31 13:57:59,240 - __main__ - INFO - Attempting login for: himanshukumar276129@gmail.com
+2025-12-31 13:57:59,469 - __main__ - INFO - Login successful
+2025-12-31 14:01:15,768 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 14:01:15,976 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 14:01:35,150 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 14:01:35,296 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 14:01:37,333 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 14:01:37,481 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 14:01:37,535 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 14:01:37,674 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 14:01:44,631 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 14:01:44,820 - __main__ - INFO - Login successful
+2025-12-31 14:02:06,727 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 14:02:06,878 - __main__ - INFO - Login successful
+2025-12-31 14:02:30,855 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 14:02:31,019 - __main__ - INFO - Login successful
+2025-12-31 14:08:58,920 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 14:08:59,062 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 14:09:00,126 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 14:09:00,281 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 14:09:00,336 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 14:09:00,494 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 14:09:02,787 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 14:09:02,973 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 14:09:03,773 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 14:09:03,937 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 14:09:04,909 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 14:09:05,053 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 14:09:15,023 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 14:09:15,186 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2025-12-31 14:09:25,957 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 14:09:26,193 - __main__ - INFO - Login successful
+2025-12-31 14:09:55,662 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 14:09:55,838 - __main__ - INFO - Login successful
+2025-12-31 14:12:39,662 - __main__ - INFO - Attempting login for: testemail03126@gmail.com
+2025-12-31 14:12:39,993 - __main__ - INFO - Login successful
+2025-12-31 14:15:08,803 - __main__ - ERROR - UPDATE PROFILE ERROR: User not allowed
+2025-12-31 14:16:39,870 - __main__ - ERROR - UPDATE PROFILE ERROR: User not allowed
+2025-12-31 14:16:49,315 - __main__ - ERROR - UPDATE PROFILE ERROR: User not allowed
+2025-12-31 15:04:43,190 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 15:04:45,227 - __main__ - INFO - Login successful
+2025-12-31 15:05:52,665 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 15:05:52,972 - __main__ - INFO - Login successful
+2025-12-31 15:06:13,162 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2025-12-31 15:06:13,339 - __main__ - INFO - Login successful
+2025-12-31 15:06:22,014 - __main__ - ERROR - UPDATE PROFILE ERROR: User not allowed
+2025-12-31 15:06:34,671 - __main__ - ERROR - UPDATE PROFILE ERROR: User not allowed
+2025-12-31 15:08:36,692 - __main__ - ERROR - UPDATE PROFILE ERROR: This endpoint requires a valid Bearer token
+2025-12-31 15:33:20,207 - __main__ - ERROR - UPDATE PROFILE ERROR: This endpoint requires a valid Bearer token
+2026-01-01 15:49:50,950 - __main__ - INFO - Using OpenRouter AI: nex-agi/deepseek-v3.1-nex-n1:free
+2026-01-01 15:49:54,893 - __main__ - INFO - Using OpenRouter AI: nex-agi/deepseek-v3.1-nex-n1:free
+2026-01-01 16:10:22,044 - __main__ - INFO - Using OpenRouter AI: nex-agi/deepseek-v3.1-nex-n1:free
+2026-01-01 16:10:22,045 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 16:10:26,953 - __main__ - INFO - Using OpenRouter AI: nex-agi/deepseek-v3.1-nex-n1:free
+2026-01-01 16:10:26,954 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 16:20:48,997 - __main__ - INFO - Using OpenRouter AI: nex-agi/deepseek-v3.1-nex-n1:free
+2026-01-01 16:20:48,999 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 16:20:49,000 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 16:30:37,168 - __main__ - INFO - Using OpenRouter AI: nex-agi/deepseek-v3.1-nex-n1:free
+2026-01-01 16:30:37,169 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 16:30:37,169 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 16:30:40,638 - __main__ - INFO - Using OpenRouter AI: nex-agi/deepseek-v3.1-nex-n1:free
+2026-01-01 16:30:40,640 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 16:30:40,641 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 17:13:24,715 - __main__ - INFO - Using OpenRouter AI: nex-agi/deepseek-v3.1-nex-n1:free
+2026-01-01 17:13:24,722 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 17:13:24,723 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 17:19:44,632 - __main__ - INFO - Using OpenRouter AI: nex-agi/deepseek-v3.1-nex-n1:free
+2026-01-01 17:19:44,632 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 17:19:44,633 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 17:23:13,977 - __main__ - INFO - Using OpenRouter AI: nex-agi/deepseek-v3.1-nex-n1:free
+2026-01-01 17:23:13,978 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 17:23:13,979 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 17:25:19,274 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 17:25:19,276 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 17:25:19,278 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 17:25:23,061 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 17:25:23,062 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 17:25:23,062 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 17:27:25,871 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 17:27:25,874 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 17:27:25,881 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 17:42:19,699 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 17:42:19,699 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 17:42:19,699 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 17:42:28,331 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 17:42:28,331 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 17:42:28,332 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 17:42:38,400 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 17:42:38,400 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 17:42:38,401 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 17:43:59,691 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 17:43:59,691 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 17:43:59,692 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 20:19:09,291 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 20:19:09,295 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 20:19:09,296 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 20:19:14,085 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 20:19:14,086 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 20:19:14,089 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 20:50:17,000 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 20:50:17,003 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 20:50:17,004 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 20:50:17,614 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 20:50:21,343 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 20:50:21,344 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 20:50:21,344 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 20:50:21,935 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 20:56:09,733 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 20:56:09,734 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 20:56:09,734 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 20:56:10,425 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 20:56:27,308 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 20:56:27,309 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 20:56:27,309 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 20:56:27,866 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 21:04:42,733 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 21:04:42,734 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 21:04:42,735 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 21:04:44,073 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 21:05:50,688 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 21:05:50,689 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 21:05:50,690 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 21:05:51,301 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 21:05:59,897 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 21:05:59,897 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 21:05:59,898 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 21:06:00,490 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 21:06:53,243 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 21:06:53,276 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 21:06:53,276 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 21:06:54,118 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 21:07:22,127 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 21:07:22,127 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 21:07:22,128 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 21:07:22,834 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 21:07:58,432 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 21:07:58,433 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 21:07:58,436 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 21:07:59,645 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 21:45:56,507 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 21:45:56,507 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 21:45:56,508 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 21:45:57,076 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 21:46:06,363 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 21:46:06,364 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 21:46:06,364 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 21:46:06,920 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-01 21:51:50,627 - __main__ - INFO - Using OpenRouter AI: deepseek/deepseek-r1-0528:free
+2026-01-01 21:51:50,627 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-01 21:51:50,628 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-01 21:51:51,602 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-03 20:42:53,580 - __main__ - INFO - OpenRouter initialized as primary AI: deepseek/deepseek-r1-0528
+2026-01-03 20:42:54,268 - __main__ - INFO - Gemini initialized as fallback AI
+2026-01-03 20:42:54,269 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-03 20:42:54,270 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-03 20:42:54,904 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-03 20:42:58,771 - __main__ - INFO - OpenRouter initialized as primary AI: deepseek/deepseek-r1-0528
+2026-01-03 20:42:59,236 - __main__ - INFO - Gemini initialized as fallback AI
+2026-01-03 20:42:59,236 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-03 20:42:59,236 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-03 20:42:59,914 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-03 20:43:11,985 - __main__ - INFO - Attempting primary AI (OpenRouter)...
+2026-01-03 20:43:13,629 - __main__ - WARNING - Primary AI returned an error response, switching to fallback.
+2026-01-03 20:43:13,629 - __main__ - INFO - Using fallback AI (Gemini)...
+2026-01-03 20:44:54,968 - __main__ - INFO - OpenRouter initialized as primary AI: deepseek/deepseek-r1-0528
+2026-01-03 20:44:55,613 - __main__ - INFO - Gemini initialized as third AI (fallback)
+2026-01-03 20:44:55,613 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-03 20:44:55,614 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-03 20:44:56,610 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-03 20:48:11,320 - __main__ - INFO - Attempting Tier 1 Primary AI (OpenRouter)...
+2026-01-03 20:48:13,092 - __main__ - WARNING - Tier 1 Primary AI returned an error response.
+2026-01-03 20:48:13,093 - __main__ - INFO - Using Tier 3 Fallback AI (Gemini)...
+2026-01-03 20:49:26,523 - __main__ - INFO - OpenRouter initialized as primary AI: deepseek/deepseek-r1-0528
+2026-01-03 20:49:26,523 - __main__ - INFO - OpenRouter initialized as secondary AI: openai/gpt-oss-120b
+2026-01-03 20:49:27,041 - __main__ - INFO - Gemini initialized as third AI (fallback)
+2026-01-03 20:49:27,043 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-03 20:49:27,044 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-03 20:49:28,125 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-03 20:50:10,794 - __main__ - INFO - OpenRouter initialized as primary AI: deepseek/deepseek-r1-0528
+2026-01-03 20:50:10,798 - __main__ - INFO - OpenRouter initialized as secondary AI: openai/gpt-oss-120b
+2026-01-03 20:50:11,389 - __main__ - INFO - Gemini initialized as third AI (fallback)
+2026-01-03 20:50:11,402 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-03 20:50:11,403 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-03 20:50:12,128 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 16:09:42,502 - __main__ - INFO - Total AI tiers available: 3
+2026-01-04 16:09:42,503 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 16:09:42,503 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 16:09:43,178 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 16:09:47,986 - __main__ - INFO - Total AI tiers available: 3
+2026-01-04 16:09:47,986 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 16:09:47,986 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 16:09:48,635 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 16:38:57,379 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 16:38:57,379 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 16:38:57,380 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 16:38:58,057 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 16:39:02,658 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 16:39:02,659 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 16:39:02,659 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 16:39:03,400 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 16:40:36,778 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 16:40:36,780 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 16:40:36,783 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 16:40:37,730 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 16:40:43,130 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 16:40:43,130 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 16:40:43,138 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 16:40:43,839 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 16:49:23,563 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 16:49:23,564 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 16:49:23,565 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 16:49:24,278 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 16:49:29,071 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 16:49:29,072 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 16:49:29,073 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 16:49:30,530 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 16:50:58,537 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 16:50:58,538 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 16:50:58,538 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 16:50:59,914 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 16:51:07,747 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 16:51:07,747 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 16:51:07,748 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 16:51:09,191 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 17:04:42,292 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 17:04:42,293 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 17:04:42,293 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 17:04:43,074 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 17:04:49,350 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 17:04:49,351 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 17:04:49,351 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 17:04:50,198 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 17:08:15,827 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 17:08:15,832 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 17:08:15,835 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 17:08:16,708 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 17:08:23,438 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 17:08:23,441 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 17:08:23,444 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 17:08:24,302 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 17:15:38,010 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 17:15:38,011 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 17:15:38,011 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 17:15:38,948 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 17:20:03,172 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 17:20:03,173 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 17:20:03,174 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 17:20:03,724 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 17:20:08,324 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 17:20:08,324 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 17:20:08,325 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 17:20:08,971 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 20:43:58,042 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 20:43:58,045 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 20:43:58,047 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 20:43:58,734 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 20:43:58,735 - __main__ - INFO - Freepik Image AI enabled
+2026-01-04 20:44:04,015 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 20:44:04,016 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 20:44:04,017 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 20:44:05,134 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 20:44:05,136 - __main__ - INFO - Freepik Image AI enabled
+2026-01-04 20:46:59,697 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 20:46:59,698 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 20:46:59,700 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 20:47:01,015 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 20:47:01,016 - __main__ - INFO - Freepik Image AI enabled
+2026-01-04 20:51:17,522 - __main__ - INFO - Total AI tiers available: 6
+2026-01-04 20:51:17,524 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-04 20:51:17,529 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-04 20:51:18,378 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-04 20:51:18,378 - __main__ - INFO - Freepik Image AI enabled
+2026-01-06 11:37:12,260 - __main__ - INFO - Total AI tiers available: 7
+2026-01-06 11:37:12,261 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-06 11:37:12,262 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-06 11:37:12,932 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-06 11:37:12,932 - __main__ - INFO - Freepik Image AI enabled
+2026-01-06 11:37:12,932 - __main__ - INFO - Hugging Face Image AI enabled
+2026-01-06 11:37:18,029 - __main__ - INFO - Total AI tiers available: 7
+2026-01-06 11:37:18,029 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-06 11:37:18,036 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-06 11:37:18,688 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-06 11:37:18,689 - __main__ - INFO - Freepik Image AI enabled
+2026-01-06 11:37:18,690 - __main__ - INFO - Hugging Face Image AI enabled
+2026-01-06 11:49:40,463 - __main__ - INFO - Attempting login for: heyhimanshu9009@outlook.com
+2026-01-06 11:49:40,659 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2026-01-06 11:50:16,967 - __main__ - INFO - Attempting login for: heyhimanshu9009@outlook.com
+2026-01-06 11:50:17,247 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2026-01-06 11:50:29,182 - __main__ - INFO - Attempting login for: heyhimanshu9009@outlook.com
+2026-01-06 11:50:29,644 - __main__ - ERROR - LOGIN ERROR: Email not confirmed
+2026-01-06 11:50:38,026 - __main__ - INFO - Attempting login for: heyhimanshu9009@gmail.com
+2026-01-06 11:50:38,168 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2026-01-06 11:50:39,652 - __main__ - INFO - Attempting login for: heyhimanshu9009@gmail.com
+2026-01-06 11:50:39,721 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2026-01-06 11:50:41,841 - __main__ - INFO - Attempting login for: heyhimanshu9009@gmail.com
+2026-01-06 11:50:41,907 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2026-01-06 11:50:51,582 - __main__ - INFO - Attempting login for: heyhkhimanshu@gmail.com
+2026-01-06 11:50:51,876 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2026-01-06 11:50:54,922 - __main__ - INFO - Attempting login for: heyhkhimanshu@gmail.com
+2026-01-06 11:50:55,070 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2026-01-06 11:51:09,791 - __main__ - INFO - Attempting login for: heyhkhimanshu@gmail.com
+2026-01-06 11:51:10,047 - __main__ - INFO - Login successful
+2026-01-06 12:10:11,479 - __main__ - INFO - Total AI tiers available: 7
+2026-01-06 12:10:11,489 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-06 12:10:11,491 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-06 12:10:12,428 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-06 12:10:12,429 - __main__ - INFO - Freepik Image AI enabled
+2026-01-06 12:10:12,430 - __main__ - INFO - Hugging Face Image AI enabled
+2026-01-06 12:10:17,565 - __main__ - INFO - Total AI tiers available: 7
+2026-01-06 12:10:17,565 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-06 12:10:17,565 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-06 12:10:18,097 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-06 12:10:18,097 - __main__ - INFO - Freepik Image AI enabled
+2026-01-06 12:10:18,097 - __main__ - INFO - Hugging Face Image AI enabled
+2026-01-06 12:11:10,771 - __main__ - ERROR - UPDATE PROFILE ERROR: This endpoint requires a valid Bearer token
+2026-01-06 12:11:42,082 - __main__ - INFO - Attempting login for: hkhimanshu9009@gmail.com
+2026-01-06 12:11:42,599 - __main__ - INFO - Login successful
+2026-01-06 12:12:06,326 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2026-01-06 12:12:06,571 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2026-01-06 12:12:09,626 - __main__ - INFO - Attempting login for: himanshukumar892960@gmail.com
+2026-01-06 12:12:09,790 - __main__ - INFO - Login successful
+2026-01-06 12:13:52,767 - __main__ - ERROR - UPDATE PROFILE ERROR: User not allowed
+2026-01-06 12:20:36,923 - __main__ - INFO - Attempting login for: heyhimanshu9009@outlook.com
+2026-01-06 12:20:38,362 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2026-01-06 12:20:45,457 - __main__ - INFO - Attempting login for: heyhimanshu9009@outlook.com
+2026-01-06 12:20:45,668 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2026-01-06 12:21:00,161 - __main__ - INFO - Attempting login for: hkhimanshu9009@outlook.com
+2026-01-06 12:21:00,263 - __main__ - ERROR - LOGIN ERROR: Invalid login credentials
+2026-01-06 12:21:11,170 - __main__ - INFO - Attempting login for: hkhimanshu9009@gmail.com
+2026-01-06 12:21:11,429 - __main__ - INFO - Login successful
+2026-01-06 12:27:58,261 - __main__ - INFO - Attempting login for: hkhimanshu9009@gmail.com
+2026-01-06 12:27:59,440 - __main__ - INFO - Login successful
+2026-01-06 12:29:46,653 - __main__ - INFO - Total AI tiers available: 7
+2026-01-06 12:29:46,653 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-06 12:29:46,654 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-06 12:29:47,283 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-06 12:29:47,284 - __main__ - INFO - Freepik Image AI enabled
+2026-01-06 12:29:47,284 - __main__ - INFO - Hugging Face Image AI enabled
+2026-01-06 12:29:56,396 - __main__ - INFO - Total AI tiers available: 7
+2026-01-06 12:29:56,397 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-06 12:29:56,397 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-06 12:29:56,981 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-06 12:29:56,981 - __main__ - INFO - Freepik Image AI enabled
+2026-01-06 12:29:56,981 - __main__ - INFO - Hugging Face Image AI enabled
+2026-01-06 12:30:06,583 - __main__ - INFO - Total AI tiers available: 7
+2026-01-06 12:30:06,595 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-06 12:30:06,666 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-06 12:30:07,288 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-06 12:30:07,288 - __main__ - INFO - Freepik Image AI enabled
+2026-01-06 12:30:07,288 - __main__ - INFO - Hugging Face Image AI enabled
+2026-01-06 12:30:28,653 - __main__ - INFO - Total AI tiers available: 7
+2026-01-06 12:30:28,653 - __main__ - INFO - Image generation enabled with model: provider-4/imagen-4
+2026-01-06 12:30:28,654 - __main__ - INFO - Stability AI enabled with model: sd3-large-turbo
+2026-01-06 12:30:29,250 - __main__ - INFO - RunwayML Video AI enabled
+2026-01-06 12:30:29,250 - __main__ - INFO - Freepik Image AI enabled
+2026-01-06 12:30:29,250 - __main__ - INFO - Hugging Face Image AI enabled

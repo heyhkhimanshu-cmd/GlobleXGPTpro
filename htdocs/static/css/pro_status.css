@@ -1,0 +1,42 @@
+/* Pro Plan UI Components */
+.user-avatar-tiny {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 0;
+}
+
+.pro-badge {
+    animation: goldGlow 2s infinite alternate;
+    cursor: default;
+    user-select: none;
+    background: linear-gradient(135deg, #FFD700, #FFA500) !important;
+    color: #000 !important;
+    font-size: 10px !important;
+    font-weight: 800 !important;
+    padding: 2px 6px !important;
+    border-radius: 4px !important;
+    margin-left: 8px !important;
+}
+
+@keyframes goldGlow {
+    from {
+        box-shadow: 0 0 2px rgba(255, 215, 0, 0.4);
+    }
+
+    to {
+        box-shadow: 0 0 12px rgba(255, 215, 0, 0.8);
+    }
+}
+
+.welcome-pro-tag {
+    display: inline-block;
+    padding: 0 5px;
+    letter-spacing: 1px;
+    background: linear-gradient(135deg, #FFD700, #FFA500);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
